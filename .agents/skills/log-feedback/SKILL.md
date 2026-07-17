@@ -1,6 +1,6 @@
 ---
 name: log-feedback
-description: Record a structured, evidence-based evaluation after testing another agent skill. Use when the user runs /log-feedback or asks to log, record, summarize, or evaluate a skill test completed in this conversation, especially a Porsche Design System package skill. Write one Markdown log under .agents/skill-tests with version provenance, activation behavior, separate task and skill outcomes, evidence attribution, verification, and traceable improvement findings. Do not use for implementing fixes, re-running the task, general documentation, or ordinary code review.
+description: Record a structured, evidence-based evaluation after testing another agent skill. Use when the user runs /log-feedback or asks to log, record, summarize, or evaluate a skill test completed in this conversation, especially a Porsche Design System package skill. Create one test folder under .agents/skill-tests containing feedback.md and relevant outcome artifacts such as screenshots, source snapshots, diffs, or generated files. Capture version provenance, activation behavior, separate task and skill outcomes, evidence attribution, verification, and traceable improvement findings. Do not use for implementing fixes, re-running the task, general documentation, or ordinary code review.
 ---
 
 # Log Feedback
@@ -22,7 +22,7 @@ test, or implement a suggested improvement.
 - Prefer repository-relative, package-relative, or skill-relative paths over absolute paths that
   expose local usernames or machine details.
 - Give every problem a finding ID and connect every suggested improvement to one or more findings.
-- Never overwrite an existing log.
+- Create one self-contained folder per test and never overwrite an existing test folder.
 
 ## 1. Identify the test
 
@@ -33,6 +33,8 @@ Determine from the conversation:
 3. Whether activation was expected from the tested skill's activation description.
 4. Whether and how the skill was invoked.
 5. The files read, facts used, implementation produced, and verification performed.
+6. The screenshots, source files, diffs, test output, or generated files that best demonstrate the
+   result.
 
 If the session contains multiple plausible tests or the primary skill cannot be identified, ask one
 clarifying question before writing a file. Non-critical unavailable values can be `unknown`.
@@ -172,7 +174,33 @@ Report these modalities independently:
 Static checks alone do not verify that a UI renders or behaves correctly. Do not claim stronger
 verification than occurred.
 
-## 8. Create traceable findings
+## 8. Collect outcome artifacts
+
+Create an `artifacts/` directory inside the test folder. Copy relevant outcomes that already exist
+into it without modifying their contents. Useful artifacts include:
+
+- screenshots or recordings of the result;
+- source files created or materially changed by the task;
+- focused patches or diffs;
+- generated documents or output files;
+- test, build, accessibility, or browser reports that help explain the outcome.
+
+Artifacts demonstrate the produced result. They are different from evidence sources, which explain
+where facts or guidance came from.
+
+Use descriptive names and preserve useful source structure when practical, for example
+`artifacts/screenshots/desktop.png` or `artifacts/src/components/AccountSummary.tsx`. Record every
+included artifact in frontmatter with its bundle-relative path, kind, original project-relative path,
+and purpose.
+
+Do not move or delete project source files. Copy snapshots into the bundle. Files already placed next
+to a legacy flat log can be moved into its bundle during migration.
+
+Do not include credentials, environment files, private user data, dependency directories, general
+build output, or unrelated large files. Prefer a focused diff over copying many files. If no useful
+artifact exists, keep the `artifacts/` directory empty and use `artifacts: []`.
+
+## 9. Create traceable findings
 
 Create one structured finding for each material problem. Use:
 
@@ -194,22 +222,27 @@ insufficient.
 Every "What didn't work" bullet must cite a finding ID. Every suggested improvement must cite the
 finding it addresses. If there are no material findings, use an empty list and say so.
 
-## 9. Write the log
+## 10. Write the test bundle
 
-Write to:
+Create:
 
-`.agents/skill-tests/<YYYY-MM-DD>-<skill-name>-<short-slug>.md`
+```text
+.agents/skill-tests/<YYYY-MM-DD>-<skill-name>-<short-slug>/
+├── feedback.md
+└── artifacts/
+```
 
 - Use the test date in local time.
 - Use a 2-4 word kebab-case task slug.
-- Use the filename stem as `test_id`.
-- If the filename exists, append `-2`, `-3`, and so on, and use that final stem as `test_id`.
+- Use the test folder name as `test_id`.
+- If the folder exists, append `-2`, `-3`, and so on, and use that final folder name as `test_id`.
+- Store all artifact paths relative to the test folder.
 
 Use this exact structure:
 
 ```markdown
 ---
-schema_version: 2
+schema_version: 3
 test_id: "<YYYY-MM-DD>-<skill-name>-<short-slug>"
 test_date: "<YYYY-MM-DD>"
 evaluator:
@@ -265,6 +298,11 @@ verification:
     runtime: "<pass|fail|partial|not_run|unknown>"
     visual: "<pass|fail|partial|not_run|unknown>"
     accessibility: "<pass|fail|partial|not_run|unknown>"
+artifacts:
+  - path: "artifacts/<relative-artifact-path>"
+    kind: "<screenshot|recording|source|diff|test_output|generated_output|other>"
+    original_path: "<project-relative-source-path|generated|unknown>"
+    description: "<why this artifact is useful>"
 evidence:
   task:
     - id: "T1"
@@ -312,14 +350,15 @@ findings:
 - <Optional context or `None`.>
 ```
 
-Use `[]` for empty `follow_up_prompts`, evidence groups, findings, command lists, or
+Use `[]` for empty `follow_up_prompts`, artifacts, evidence groups, findings, command lists, or
 `other_skills_invoked`. Keep all field names and enum spellings unchanged.
 
-## 10. Confirm
+## 11. Confirm
 
-After writing the file, report:
+After writing the bundle, report:
 
-- its path;
+- the test folder and `feedback.md` paths;
+- the number and kinds of included artifacts;
 - task outcome and skill outcome;
 - the highest-severity unresolved finding, or that no material finding was identified.
 

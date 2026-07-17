@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 test_id: "2026-07-17-porsche-design-system-components-react-country-select-flags"
 test_date: "2026-07-17"
 evaluator:
@@ -61,6 +61,7 @@ verification:
     runtime: "not_run"
     visual: "not_run"
     accessibility: "not_run"
+artifacts: []
 evidence:
   task:
     - id: "T1"
