@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { PorscheDesignSystemProvider } from "@porsche-design-system/components-react/ssr";
-import { Header } from "@/components/Header";
 
 export const metadata: Metadata = {
   title: "Porsche Design System - AI Context Playground",
@@ -14,10 +13,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="scheme-light-dark">
       <body>
         <PorscheDesignSystemProvider>
-          <Header />
           {children}
         </PorscheDesignSystemProvider>
       </body>

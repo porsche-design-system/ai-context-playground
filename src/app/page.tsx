@@ -1,21 +1,11 @@
-import {Form} from '@/components/Form';
-import {AccountSummary} from '@/components/AccountSummary';
+import { PWordmark } from "@porsche-design-system/components-react/ssr";
 
 export default function Home() {
   return (
-      <main className="grid-template py-fluid-md gap-y-fluid-lg">
-          <div className="col-wide">
-              <AccountSummary
-                  name="Alexandra Weber"
-                  email="alexandra.weber@example.com"
-                  initials="AW"
-                  status="Active"
-                  balance="€ 12,480.00"
-                  plan="Porsche Plus"
-                  memberSince="March 2019"
-              />
-          </div>
-          <Form />
-      </main>
+    <main className="flex min-h-screen flex-col items-center justify-center gap-fluid-md bg-canvas p-fluid-md text-center">
+      <PWordmark aria={{ 'aria-label': 'Porsche' }} />
+      <h1 className="prose-heading-lg text-primary">Welcome to PDS AI Context Playground</h1>
+      <p className="prose-text-sm text-contrast-medium">Minimal testing setup with PDS and Tailwind.</p>
+    </main>
   );
 }
