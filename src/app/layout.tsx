@@ -9,9 +9,8 @@ import {
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Porsche Design System - AI Context Playground",
-  description:
-    "This is a totally clean starting template with zero layout/styling dependencies.",
+  title: "Admin Panel | Porsche Models",
+  description: "Porsche Design System Admin Panel — Porsche Models overview.",
 };
 
 export default function RootLayout({
@@ -26,7 +25,7 @@ export default function RootLayout({
         {getIconLinks({ format: "jsx" })}
         {getComponentChunkLinks({ format: "jsx" })}
         {getMetaTagsAndIconLinks({
-          appTitle: "Porsche Design System - AI Context Playground",
+          appTitle: "Admin Panel | Porsche Models",
           format: "jsx",
         })}
       </head>
