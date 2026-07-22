@@ -1,1 +1,8 @@
+@import "@porsche-design-system/components-react";
 @import "tailwindcss";
+@import "@porsche-design-system/components-react/tailwindcss";
+
+/* Prevent FOUC until custom elements are defined or SSR markup is present */
+:not(:defined, [data-ssr]) {
+  visibility: hidden;
+}
