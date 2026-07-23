@@ -1,0 +1,556 @@
+--- .agents/skill-tests/2026-07-23-porsche-design-system-components-react-landing-page-figma/artifacts/src/app/components/LandingPage.tsx	2026-07-23 13:35:13
++++ src/app/components/LandingPage.tsx	2026-07-23 15:14:24
+@@ -9,10 +9,12 @@
+   PDrilldownItem,
+   PDrilldownLink,
+   PFlag,
++  type PFlagProps,
+   PHeading,
+   PLink,
+   PLinkPure,
+   PLinkTile,
++  POptgroup,
+   PSelect,
+   PSelectOption,
+   PText,
+@@ -33,23 +35,38 @@
+   appleIcon: "/landing-page/apple-icon.svg",
+ } as const;
+ 
+-const REGIONS = [
+-  { code: "de", label: "Germany" },
+-  { code: "cn", label: "China" },
+-  { code: "jp", label: "Japan" },
+-  { code: "kr", label: "South Korea" },
+-  { code: "at", label: "Austria" },
+-  { code: "fr", label: "France" },
+-  { code: "gb", label: "Great Britain" },
+-  { code: "it", label: "Italy" },
+-  { code: "pt", label: "Portugal" },
+-  { code: "es", label: "Spain" },
+-  { code: "ca", label: "Canada" },
+-  { code: "us", label: "USA" },
+-] as const;
++type Region = {
++  label: string;
++  code: NonNullable<PFlagProps["name"]>;
++  continent: string;
++};
+ 
+-type RegionCode = (typeof REGIONS)[number]["code"];
++const REGIONS: Region[] = [
++  { code: "cn", label: "China", continent: "Asia" },
++  { code: "jp", label: "Japan", continent: "Asia" },
++  { code: "kr", label: "South Korea", continent: "Asia" },
++  { code: "at", label: "Austria", continent: "Europe" },
++  { code: "fr", label: "France", continent: "Europe" },
++  { code: "de", label: "Germany", continent: "Europe" },
++  { code: "gb", label: "Great Britain", continent: "Europe" },
++  { code: "it", label: "Italy", continent: "Europe" },
++  { code: "pt", label: "Portugal", continent: "Europe" },
++  { code: "es", label: "Spain", continent: "Europe" },
++  { code: "ca", label: "Canada", continent: "North America" },
++  { code: "us", label: "USA", continent: "North America" },
++];
+ 
++type RegionCode = NonNullable<Region["code"]>;
++
++const REGION_OPTGROUPS = REGIONS.reduce(
++  (acc, entry) => {
++    if (!acc[entry.continent]) acc[entry.continent] = [];
++    acc[entry.continent].push(entry);
++    return acc;
++  },
++  {} as Record<string, Region[]>,
++);
++
+ const FOOTER_COLUMNS = [
+   {
+     title: "Legal Services",
+@@ -136,36 +153,41 @@
+   imageFirst: boolean;
+   linkLabel: string;
+ }) {
++  const imageClassName = imageFirst
++    ? "col-span-full md:col-start-1 md:col-end-7 md:row-start-1 w-full aspect-4/3 md:aspect-3/4 object-cover rounded-xl"
++    : "col-span-full md:col-start-7 md:col-end-13 md:row-start-1 w-full aspect-4/3 md:aspect-3/4 object-cover rounded-xl";
++
++  const textClassName = imageFirst
++    ? "col-span-full md:col-start-8 md:col-end-13 md:row-start-1 flex flex-col justify-center items-start"
++    : "col-span-full md:col-start-1 md:col-end-6 md:row-start-1 flex flex-col justify-center items-start";
++
+   const image = (
+-    <div className="overflow-hidden rounded-lg aspect-[3/4] w-full">
+-      {/* eslint-disable-next-line @next/next/no-img-element */}
+-      <img
+-        src={imageSrc}
+-        alt={imageAlt}
+-        className="size-full object-cover"
+-      />
+-    </div>
++    // eslint-disable-next-line @next/next/no-img-element
++    <img src={imageSrc} alt={imageAlt} className={imageClassName} />
+   );
+ 
+   const text = (
+-    <div className="flex flex-col gap-static-md justify-center">
++    <div className={textClassName}>
+       <PHeading size="md" tag="h2">
+         Some Title
+       </PHeading>
+-      <PText size="sm">
++      <PText size="sm" className="mt-fluid-sm">
+         Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy
+         eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
+         voluptua. At vero eos et accusam et justo duo dolores et ea rebum
+       </PText>
+-      <PText size="xs">
++      <PText size="xs" color="contrast-medium" className="mt-fluid-sm">
+         Lorem ipsum dolor sit amet, consetetur sadipscing elitr
+       </PText>
+-      <PLink href="#">{linkLabel}</PLink>
++      <PLink href="#" className="mt-fluid-lg">
++        {linkLabel}
++      </PLink>
+     </div>
+   );
+ 
+   return (
+-    <section className="grid grid-cols-1 items-center gap-fluid-xl md:grid-cols-2">
++    <div className="col-span-full grid grid-cols-subgrid gap-y-fluid-lg">
++      {/* DOM order follows visual reading order */}
+       {imageFirst ? (
+         <>
+           {image}
+@@ -177,7 +199,7 @@
+           {image}
+         </>
+       )}
+-    </section>
++    </div>
+   );
+ }
+ 
+@@ -282,84 +304,97 @@
+         <PDrilldownLink href="#shop">Shop</PDrilldownLink>
+       </PDrilldown>
+ 
+-      <section className="scheme-dark bg-canvas py-fluid-xl px-fluid-lg">
+-        <div className="grid grid-cols-1 gap-fluid-md md:grid-cols-2 mx-auto w-full">
+-          <PLinkTile
+-            href="#tickets"
+-            description="Teaser Headline"
+-            label="Tickets 2026"
+-            aspectRatio="1/1"
+-            weight="semi-bold"
+-            size="medium"
+-            gradient
+-          >
+-            {/* eslint-disable-next-line @next/next/no-img-element */}
+-            <img src={ASSETS.teaser1} alt="" />
+-          </PLinkTile>
+-          <PLinkTile
+-            href="#results"
+-            description="Teaser Headline"
+-            label="Results"
+-            aspectRatio="1/1"
+-            weight="semi-bold"
+-            size="medium"
+-            gradient
+-          >
+-            {/* eslint-disable-next-line @next/next/no-img-element */}
+-            <img src={ASSETS.teaser2} alt="" />
+-          </PLinkTile>
+-        </div>
+-      </section>
+-
+-      <section className="py-fluid-xl bg-canvas" id="carousel">
+-        <PCarousel
+-          heading="Carousel"
+-          headingSize="x-large"
+-          width="extended"
+-          pagination
+-          alignHeader="center"
+-          slidesPerPage={1}
+-          aria={{ "aria-label": "Featured content carousel" }}
+-          skipLinkTarget="#content-blocks"
++      <main className="grid-template gap-y-fluid-xl pb-fluid-2xl">
++        <section
++          className="scheme-dark col-full grid grid-cols-subgrid gap-y-fluid-md bg-canvas py-fluid-xl"
++          aria-label="Teasers"
+         >
+-          {CAROUSEL_SLIDES.map((slide, index) => (
++          <div className="col-basic grid grid-cols-subgrid gap-fluid-md">
+             <PLinkTile
+-              key={`${slide.src}-${index}`}
+-              href={`#slide-${index + 1}`}
+-              description={slide.description}
+-              label={slide.label}
+-              aspectRatio="16/9"
++              className="col-span-full sm:col-span-one-half"
++              href="#tickets"
++              description="Teaser Headline"
++              label="Tickets 2026"
++              aspectRatio="1/1"
+               weight="semi-bold"
+               size="medium"
+               gradient
+             >
+               {/* eslint-disable-next-line @next/next/no-img-element */}
+-              <img src={slide.src} alt="" />
++              <img src={ASSETS.teaser1} alt="" />
+             </PLinkTile>
+-          ))}
+-        </PCarousel>
+-      </section>
++            <PLinkTile
++              className="col-span-full sm:col-span-one-half"
++              href="#results"
++              description="Teaser Headline"
++              label="Results"
++              aspectRatio="1/1"
++              weight="semi-bold"
++              size="medium"
++              gradient
++            >
++              {/* eslint-disable-next-line @next/next/no-img-element */}
++              <img src={ASSETS.teaser2} alt="" />
++            </PLinkTile>
++          </div>
++        </section>
+ 
+-      <div
+-        id="content-blocks"
+-        className="flex flex-col gap-fluid-xl px-fluid-lg py-fluid-xl mx-auto w-full"
+-      >
+-        <ContentBlock
+-          imageSrc={ASSETS.content1}
+-          imageAlt="Driver view of a Porsche steering wheel and dashboard"
+-          imageFirst
+-          linkLabel="Some Label"
+-        />
+-        <ContentBlock
+-          imageSrc={ASSETS.content2}
+-          imageAlt="Porsche chronograph watch on a wrist"
+-          imageFirst={false}
+-          linkLabel="Some label"
+-        />
+-      </div>
++        <section
++          className="col-full grid grid-cols-subgrid py-fluid-xl bg-canvas"
++          id="carousel"
++          aria-label="Carousel"
++        >
++          <PCarousel
++            className="col-span-full"
++            heading="Carousel"
++            headingSize="x-large"
++            width="extended"
++            pagination
++            alignHeader="center"
++            slidesPerPage={1}
++            aria={{ "aria-label": "Featured content carousel" }}
++            skipLinkTarget="#content-blocks"
++          >
++            {CAROUSEL_SLIDES.map((slide, index) => (
++              <PLinkTile
++                key={`${slide.src}-${index}`}
++                href={`#slide-${index + 1}`}
++                description={slide.description}
++                label={slide.label}
++                aspectRatio="16/9"
++                weight="semi-bold"
++                size="medium"
++                gradient
++              >
++                {/* eslint-disable-next-line @next/next/no-img-element */}
++                <img src={slide.src} alt="" />
++              </PLinkTile>
++            ))}
++          </PCarousel>
++        </section>
+ 
+-      <footer className="bg-surface py-fluid-xl px-fluid-lg">
+-        <div className="flex flex-col gap-fluid-xl mx-auto w-full">
++        <section
++          id="content-blocks"
++          className="col-basic grid grid-cols-subgrid gap-y-fluid-xl"
++          aria-label="Content"
++        >
++          <ContentBlock
++            imageSrc={ASSETS.content1}
++            imageAlt="Driver view of a Porsche steering wheel and dashboard"
++            imageFirst
++            linkLabel="Some Label"
++          />
++          <ContentBlock
++            imageSrc={ASSETS.content2}
++            imageAlt="Porsche chronograph watch on a wrist"
++            imageFirst={false}
++            linkLabel="Some label"
++          />
++        </section>
++      </main>
++
++      <footer className="grid-template py-fluid-xl bg-surface">
++        <div className="col-extended grid xs:grid-cols-2 md:grid-cols-3 gap-fluid-md">
+           <PSelect
+             name="region"
+             label="Change your delivery country"
+@@ -371,134 +406,143 @@
+               }
+             }}
+           >
+-            <span slot="selected" className="flex items-center gap-static-sm">
+-              <PFlag name={selectedRegion.code} />
+-              {selectedRegion.label}
+-            </span>
+-            {REGIONS.map((entry) => (
+-              <PSelectOption key={entry.code} value={entry.code}>
+-                <span className="flex items-center gap-static-sm">
+-                  <PFlag name={entry.code} />
+-                  {entry.label}
+-                </span>
+-              </PSelectOption>
++            <span
++              slot="selected"
++              className="h-full flex items-center gap-fluid-sm grow"
++            >
++              <PFlag name={selectedRegion.code} />
++              <p className="prose-text-sm truncate m-0">
++                {selectedRegion.label}
++              </p>
++            </span>
++            {Object.entries(REGION_OPTGROUPS).map(([continent, options]) => (
++              <POptgroup key={continent} label={continent}>
++                {options.map((entry) => (
++                  <PSelectOption key={entry.code} value={entry.code}>
++                    <div className="w-full flex items-center gap-fluid-sm">
++                      <PFlag name={entry.code} />
++                      <p className="prose-text-sm m-0">{entry.label}</p>
++                    </div>
++                  </PSelectOption>
++                ))}
++              </POptgroup>
+             ))}
+           </PSelect>
++        </div>
+ 
+-          <nav
+-            aria-label="Footer"
+-            className="grid grid-cols-1 gap-fluid-lg md:grid-cols-3"
+-          >
+-            {FOOTER_COLUMNS.map((column) => (
+-              <div key={column.title} className="flex flex-col gap-static-md">
+-                <PHeading tag="h3" size="2xs">
+-                  {column.title}
+-                </PHeading>
+-                <ul className="flex flex-col gap-static-sm list-none p-0 m-0">
+-                  {column.links.map((label) => (
+-                    <li key={label}>
+-                      <PLinkPure href="#" icon="none">
+-                        {label}
+-                      </PLinkPure>
+-                    </li>
+-                  ))}
+-                </ul>
+-              </div>
++        <nav
++          aria-label="Footer"
++          className="col-extended grid xs:grid-cols-2 md:grid-cols-3 gap-x-fluid-md gap-y-fluid-lg mt-fluid-sm mb-fluid-lg"
++        >
++          {FOOTER_COLUMNS.map((column) => (
++            <div key={column.title} className="flex flex-col gap-fluid-sm">
++              <PHeading tag="h3" size="2xs" color="contrast-medium">
++                {column.title}
++              </PHeading>
++              <ul className="grid gap-fluid-sm list-none p-0 m-0">
++                {column.links.map((label) => (
++                  <li key={label}>
++                    <PLinkPure href="#" icon="none">
++                      {label}
++                    </PLinkPure>
++                  </li>
++                ))}
++              </ul>
++            </div>
++          ))}
++        </nav>
++
++        <div className="col-extended flex flex-wrap items-center gap-fluid-md mb-fluid-lg">
++          <div className="flex gap-fluid-md">
++            {SOCIAL_LINKS.map((social) => (
++              <PLinkPure
++                key={social.label}
++                href={`#${social.label.toLowerCase()}`}
++                icon={social.icon}
++                hideLabel
++                aria={{ "aria-label": social.label }}
++              >
++                {social.label}
++              </PLinkPure>
+             ))}
+-          </nav>
++          </div>
+ 
+-          <div className="flex flex-wrap items-center gap-fluid-md">
+-            <div className="flex gap-static-lg">
+-              {SOCIAL_LINKS.map((social) => (
+-                <PLinkPure
+-                  key={social.label}
+-                  href={`#${social.label.toLowerCase()}`}
+-                  icon={social.icon}
+-                  hideLabel
+-                  aria={{ "aria-label": social.label }}
+-                >
+-                  {social.label}
+-                </PLinkPure>
+-              ))}
+-            </div>
++          <div className="flex gap-fluid-xs" aria-label="Payment methods">
++            {/* eslint-disable-next-line @next/next/no-img-element */}
++            <img src={ASSETS.mastercard} alt="Mastercard" width={88} height={54} />
++            {/* eslint-disable-next-line @next/next/no-img-element */}
++            <img src={ASSETS.paypal} alt="PayPal" width={88} height={54} />
++            {/* eslint-disable-next-line @next/next/no-img-element */}
++            <img src={ASSETS.visa} alt="Visa" width={88} height={54} />
++          </div>
+ 
+-            <div className="flex gap-static-xs" aria-label="Payment methods">
++          <div className="flex gap-static-md">
++            <a
++              href="https://play.google.com/store"
++              className="inline-flex items-center gap-static-xs bg-primary text-canvas rounded-sm px-static-sm h-10 w-[120px]"
++              aria-label="Get it on Google Play"
++            >
+               {/* eslint-disable-next-line @next/next/no-img-element */}
+-              <img src={ASSETS.mastercard} alt="Mastercard" width={88} height={54} />
+-              {/* eslint-disable-next-line @next/next/no-img-element */}
+-              <img src={ASSETS.paypal} alt="PayPal" width={88} height={54} />
+-              {/* eslint-disable-next-line @next/next/no-img-element */}
+-              <img src={ASSETS.visa} alt="Visa" width={88} height={54} />
+-            </div>
+-
+-            <div className="flex gap-static-md">
+-              <a
+-                href="https://play.google.com/store"
+-                className="inline-flex items-center gap-static-xs bg-primary text-canvas rounded-sm px-static-sm h-10 w-[120px]"
+-                aria-label="Get it on Google Play"
+-              >
++              <img
++                src={ASSETS.googlePlayIcon}
++                alt=""
++                width={21}
++                height={24}
++                className="shrink-0"
++              />
++              <span className="flex flex-col leading-none">
++                <span className="text-[10px] uppercase">Get it on</span>
+                 {/* eslint-disable-next-line @next/next/no-img-element */}
+                 <img
+-                  src={ASSETS.googlePlayIcon}
+-                  alt=""
+-                  width={21}
+-                  height={24}
+-                  className="shrink-0"
++                  src={ASSETS.googlePlayText}
++                  alt="Google Play"
++                  width={74}
++                  height={15}
+                 />
+-                <span className="flex flex-col leading-none">
+-                  <span className="text-[10px] uppercase">Get it on</span>
+-                  {/* eslint-disable-next-line @next/next/no-img-element */}
+-                  <img
+-                    src={ASSETS.googlePlayText}
+-                    alt="Google Play"
+-                    width={74}
+-                    height={15}
+-                  />
+-                </span>
+-              </a>
+-              <a
+-                href="https://www.apple.com/app-store/"
+-                className="inline-flex items-center gap-static-xs bg-primary text-canvas rounded-sm px-static-sm h-10 w-[120px]"
+-                aria-label="Download on the App Store"
+-              >
+-                {/* eslint-disable-next-line @next/next/no-img-element */}
+-                <img
+-                  src={ASSETS.appleIcon}
+-                  alt=""
+-                  width={20}
+-                  height={24}
+-                  className="shrink-0"
+-                />
+-                <span className="flex flex-col leading-none text-canvas">
+-                  <span className="text-[9px]">Download on the</span>
+-                  <span className="text-[18px] tracking-tight">App Store</span>
+-                </span>
+-              </a>
+-            </div>
++              </span>
++            </a>
++            <a
++              href="https://www.apple.com/app-store/"
++              className="inline-flex items-center gap-static-xs bg-primary text-canvas rounded-sm px-static-sm h-10 w-[120px]"
++              aria-label="Download on the App Store"
++            >
++              {/* eslint-disable-next-line @next/next/no-img-element */}
++              <img
++                src={ASSETS.appleIcon}
++                alt=""
++                width={20}
++                height={24}
++                className="shrink-0"
++              />
++              <span className="flex flex-col leading-none text-canvas">
++                <span className="text-[9px]">Download on the</span>
++                <span className="text-[18px] tracking-tight">App Store</span>
++              </span>
++            </a>
+           </div>
++        </div>
+ 
+-          <div className="flex flex-col items-center gap-fluid-md text-center">
+-            <PText size="2xs" color="contrast-medium" align="start">
+-              {LEGAL_COPY}
+-            </PText>
++        <div className="col-extended flex flex-col items-center gap-fluid-md text-center">
++          <PText size="2xs" color="contrast-medium" align="start">
++            {LEGAL_COPY}
++          </PText>
+ 
+-            <PWordmark aria={{ "aria-label": "Porsche" }} />
++          <PWordmark aria={{ "aria-label": "Porsche" }} />
+ 
+-            <PText size="2xs" color="contrast-medium">
+-              © 2026 Porsche Sales and Marketplace, Inc.
+-            </PText>
++          <PText size="2xs" color="contrast-medium">
++            © 2026 Porsche Sales and Marketplace, Inc.
++          </PText>
+ 
+-            <nav
+-              aria-label="Legal"
+-              className="flex flex-wrap justify-center gap-static-md"
+-            >
+-              {LEGAL_LINKS.map((label) => (
+-                <PLinkPure key={label} href="#" icon="none" underline>
+-                  {label}
+-                </PLinkPure>
+-              ))}
+-            </nav>
+-          </div>
++          <nav
++            aria-label="Legal"
++            className="flex flex-wrap justify-center gap-static-md"
++          >
++            {LEGAL_LINKS.map((label) => (
++              <PLinkPure key={label} href="#" icon="none" underline>
++                {label}
++              </PLinkPure>
++            ))}
++          </nav>
+         </div>
+       </footer>
+     </>

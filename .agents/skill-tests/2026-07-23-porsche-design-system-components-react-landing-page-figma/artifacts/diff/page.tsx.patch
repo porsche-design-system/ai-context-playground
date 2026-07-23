@@ -1,0 +1,17 @@
+diff --git a/src/app/landing-page/page.tsx b/src/app/landing-page/page.tsx
+new file mode 100644
+index 0000000..e2de6a0
+--- /dev/null
++++ b/src/app/landing-page/page.tsx
+@@ -0,0 +1,11 @@
++import type { Metadata } from "next";
++import { LandingPage } from "../components/LandingPage";
++
++export const metadata: Metadata = {
++  title: "Landing Page | Porsche",
++  description: "Porsche Design System landing page pattern.",
++};
++
++export default function LandingPageRoute() {
++  return <LandingPage />;
++}
