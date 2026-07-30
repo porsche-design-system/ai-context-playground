@@ -1,0 +1,18 @@
+diff --git a/src/app/personalized-mailing/page.tsx b/src/app/personalized-mailing/page.tsx
+new file mode 100644
+index 0000000..046ece6
+--- /dev/null
++++ b/src/app/personalized-mailing/page.tsx
+@@ -0,0 +1,12 @@
++import type { Metadata } from "next";
++import { PersonalizedMailing } from "../components/PersonalizedMailing";
++
++export const metadata: Metadata = {
++  title: "Personalized Mailing | Porsche",
++  description:
++    "Persönliches Mailing: Lieber Herr Pillai, Ihr 911 wartet auf Sie.",
++};
++
++export default function PersonalizedMailingPage() {
++  return <PersonalizedMailing />;
++}
