@@ -1,0 +1,940 @@
+[
+  {
+    "testEngine": {
+      "name": "axe-core",
+      "version": "4.13.0"
+    },
+    "testRunner": {
+      "name": "axe"
+    },
+    "testEnvironment": {
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/151.0.0.0 Safari/537.36",
+      "windowWidth": 756,
+      "windowHeight": 413,
+      "orientationAngle": 0,
+      "orientationType": "landscape-primary"
+    },
+    "timestamp": "2026-08-12T13:00:57.025Z",
+    "url": "http://localhost:3000/personalized-mailing",
+    "toolOptions": {
+      "runOnly": {
+        "type": "tag",
+        "values": [
+          "wcag2a",
+          "wcag2aa",
+          "wcag21a",
+          "wcag21aa",
+          "wcag22aa"
+        ]
+      },
+      "reporter": "v1"
+    },
+    "incomplete": [
+      {
+        "id": "aria-prohibited-attr",
+        "impact": "serious",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag412",
+          "EN-301-549",
+          "EN-9.4.1.2",
+          "RGAAv4",
+          "RGAA-7.1.1"
+        ],
+        "description": "Ensure ARIA attributes are not prohibited for an element's role",
+        "help": "Elements must only use permitted ARIA attributes",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=webdriverjs",
+        "nodes": [
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "aria-prohibited-attr",
+                "data": {
+                  "role": null,
+                  "nodeName": "div",
+                  "messageKey": "noRoleSingular",
+                  "prohibited": [
+                    "aria-label"
+                  ]
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+              }
+            ],
+            "impact": "serious",
+            "html": "<div class=\"mb-fluid-xl grid grid-cols-2 gap-static-md md:hidden\" aria-label=\"Historische 911 Modelle\">",
+            "target": [
+              ".grid-cols-2"
+            ],
+            "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+          },
+          {
+            "any": [],
+            "all": [],
+            "none": [
+              {
+                "id": "aria-prohibited-attr",
+                "data": {
+                  "role": null,
+                  "nodeName": "div",
+                  "messageKey": "noRoleSingular",
+                  "prohibited": [
+                    "aria-label"
+                  ]
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+              }
+            ],
+            "impact": "serious",
+            "html": "<div class=\"flex gap-fluid-xs\" aria-label=\"Zahlungsmethoden\">",
+            "target": [
+              ".gap-fluid-xs"
+            ],
+            "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+          }
+        ]
+      },
+      {
+        "id": "aria-valid-attr-value",
+        "impact": "critical",
+        "tags": [
+          "cat.aria",
+          "wcag2a",
+          "wcag412",
+          "EN-301-549",
+          "EN-9.4.1.2",
+          "RGAAv4",
+          "RGAA-7.1.1"
+        ],
+        "description": "Ensure all ARIA attributes have valid values",
+        "help": "ARIA attributes must conform to valid values",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-valid-attr-value?application=webdriverjs",
+        "nodes": [
+          {
+            "any": [],
+            "all": [
+              {
+                "id": "aria-valid-attr-value",
+                "data": {
+                  "messageKey": "controlsWithinPopup",
+                  "needsReview": "aria-controls=\"listbox\""
+                },
+                "relatedNodes": [],
+                "impact": "critical",
+                "message": "Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"listbox\""
+              }
+            ],
+            "none": [],
+            "impact": "critical",
+            "html": "<button type=\"button\" role=\"combobox\" id=\"button\" tabindex=\"0\" aria-labelledby=\"label\" aria-haspopup=\"listbox\" aria-expanded=\"false\" aria-required=\"false\" aria-controls=\"listbox\" aria-autocomplete=\"none\"><slot name=\"selected\"></slot><p-icon class=\"icon hydrated\" aria-hidden=\"true\"></p-icon></button>",
+            "target": [
+              [
+                "p-select",
+                "#button"
+              ]
+            ],
+            "failureSummary": "Fix all of the following:\n  Unable to determine if aria-controls referenced ID exists on the page while using aria-haspopup: aria-controls=\"listbox\""
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=webdriverjs",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<span><slot></slot></span>",
+                    "target": [
+                      [
+                        "article:nth-child(1) > p-tag",
+                        "span"
+                      ]
+                    ]
+                  },
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-1b.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      "article:nth-child(1) > .inset-0.absolute[aria-hidden=\"true\"] > .size-full.inset-0.absolute:nth-child(2)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<span><slot></slot></span>",
+            "target": [
+              [
+                "article:nth-child(1) > p-tag",
+                "span"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-1b.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      "article:nth-child(1) > .inset-0.absolute[aria-hidden=\"true\"] > .size-full.inset-0.absolute:nth-child(2)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(1) > .z-10.relative:nth-child(4) > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-1b.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      "article:nth-child(1) > .inset-0.absolute[aria-hidden=\"true\"] > .size-full.inset-0.absolute:nth-child(2)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(1) > .z-10.relative:nth-child(4) > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-2b.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      "article:nth-child(2) > .inset-0.absolute[aria-hidden=\"true\"] > .size-full.inset-0.absolute:nth-child(2)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(2) > .z-10.relative:nth-child(4) > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-2b.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      "article:nth-child(2) > .inset-0.absolute[aria-hidden=\"true\"] > .size-full.inset-0.absolute:nth-child(2)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(2) > .z-10.relative:nth-child(4) > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<span><slot></slot></span>",
+                    "target": [
+                      [
+                        "article:nth-child(3) > p-tag",
+                        "span"
+                      ]
+                    ]
+                  },
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-3c.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      ".size-full.inset-0.absolute:nth-child(3)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<span><slot></slot></span>",
+            "target": [
+              [
+                "article:nth-child(3) > p-tag",
+                "span"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-3c.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      ".size-full.inset-0.absolute:nth-child(3)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(3) > .z-10.relative:nth-child(4) > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/highlight-3c.jpg\" alt=\"\" class=\"absolute inset-0 size-full object-cover\">",
+                    "target": [
+                      ".size-full.inset-0.absolute:nth-child(3)"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "article:nth-child(3) > .z-10.relative:nth-child(4) > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "14.2pt (18.8676px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"absolute inset-0 bg-gradient-to-b from-transparent from-[56%] to-black\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .bg-gradient-to-b.from-transparent.from-\\[56\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .max-w-\\[280px\\].z-10.relative > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"absolute inset-0 bg-gradient-to-b from-transparent from-[56%] to-black\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .bg-gradient-to-b.from-transparent.from-\\[56\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .max-w-\\[280px\\].z-10.relative > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "24.3pt (32.4336px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"absolute inset-0 bg-gradient-to-b from-transparent from-[56%] to-black\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .bg-gradient-to-b.from-transparent.from-\\[56\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<span class=\"label\"><slot></slot></span>",
+            "target": [
+              [
+                ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-0\"] > .self-start",
+                ".label"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "14.2pt (18.8676px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"absolute inset-0 bg-gradient-to-b from-transparent from-[56%] to-black\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-1\"] > .bg-gradient-to-b.from-transparent.from-\\[56\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-1\"] > .max-w-\\[280px\\].z-10.relative > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<div class=\"absolute inset-0 bg-gradient-to-b from-transparent from-[56%] to-black\" aria-hidden=\"true\"></div>",
+                    "target": [
+                      ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-1\"] > .bg-gradient-to-b.from-transparent.from-\\[56\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".h-\\[min\\(611px\\,70vw\\)\\].p-fluid-md[slot=\"slide-1\"] > .max-w-\\[280px\\].z-10.relative > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "102.1pt (136.08px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/beauty-bg.jpg\" alt=\"\" class=\"pointer-events-none absolute left-1/2 top-1/2 h-[120%] w-[170%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover opacity-20 blur-[117px]\" aria-hidden=\"true\">",
+                    "target": [
+                      ".left-1\\/2"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"select-none text-center text-[clamp(4rem,18vw,20.625rem)] leading-none tracking-[6px] uppercase text-[rgba(107,107,112,0.23)] blur-[10.5px]\" aria-hidden=\"true\">Beauty</p>",
+            "target": [
+              ".mb-\\[-4rem\\] > .select-none.text-\\[clamp\\(4rem\\,18vw\\,20\\.625rem\\)\\].tracking-\\[6px\\]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "34.0pt (45.36px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<section id=\"history\" class=\"relative overflow-hidden bg-[#010205]\" aria-labelledby=\"history-heading\" style=\"background-image:linear-gradient(184deg, rgba(31, 14, 32, 0) 59%, rgb(31, 14, 32) 98%), linear-gradient(90deg, rgb(1, 2, 5), rgb(1, 2, 5))\">",
+                    "target": [
+                      "#history"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"mx-auto mb-fluid-xl max-w-[900px] text-center text-[clamp(2rem,6vw,5.5rem)] leading-tight tracking-[0.08em] uppercase text-contrast-lower\" aria-hidden=\"true\">Die Geschichte, die niemals stillsteht.</p>",
+            "target": [
+              ".text-\\[clamp\\(2rem\\,6vw\\,5\\.5rem\\)\\]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "16.8pt (22.4156px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/history-bg.jpg\" alt=\"\" class=\"pointer-events-none absolute left-[-25%] top-[42%] h-[50%] w-[150%] max-w-none object-cover opacity-30 blur-[117px]\" aria-hidden=\"true\">",
+                    "target": [
+                      ".left-\\[-25\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".max-w-\\[402px\\] > p-text",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<button class=\"root\" type=\"button\"><span class=\"label\"><slot></slot></span></button>",
+                    "target": [
+                      [
+                        "p-button:nth-child(2)",
+                        "button[type=\"button\"]"
+                      ]
+                    ]
+                  },
+                  {
+                    "html": "<img src=\"/personalized-mailing/history-bg.jpg\" alt=\"\" class=\"pointer-events-none absolute left-[-25%] top-[42%] h-[50%] w-[150%] max-w-none object-cover opacity-30 blur-[117px]\" aria-hidden=\"true\">",
+                    "target": [
+                      ".left-\\[-25\\%\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<span class=\"label\"><slot></slot></span>",
+            "target": [
+              [
+                "p-button:nth-child(2)",
+                ".label"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "14.2pt (18.8676px)",
+                  "fontWeight": "normal",
+                  "messageKey": "imgNode",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<img src=\"/personalized-mailing/advisor.png\" alt=\"Scott Lee\" class=\"size-full object-cover scale-[1.7] origin-[35%_40%]\">",
+                    "target": [
+                      ".scale-\\[1\\.7\\]"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because element contains an image node"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".mt-fluid-lg > div:nth-child(2) > p-text:nth-child(1)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgGradient",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<section id=\"history\" class=\"relative overflow-hidden bg-[#010205]\" aria-labelledby=\"history-heading\" style=\"background-image:linear-gradient(184deg, rgba(31, 14, 32, 0) 59%, rgb(31, 14, 32) 98%), linear-gradient(90deg, rgb(1, 2, 5), rgb(1, 2, 5))\">",
+                    "target": [
+                      "#history"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element's background color could not be determined due to a background gradient"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                ".mt-fluid-lg > div:nth-child(2) > p-text:nth-child(2)",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "12.0pt (16px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"root\"><slot></slot></p>",
+            "target": [
+              [
+                "p-accordion:nth-child(1) > p-text",
+                "p"
+              ]
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=webdriverjs",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#2c2c2e",
+                  "bgColor": "#19191a",
+                  "contrastRatio": 1.26,
+                  "fontSize": "102.1pt (136.08px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [
+                  {
+                    "html": "<section id=\"beyond\" class=\"relative overflow-hidden bg-surface py-[clamp(5rem,14vw,14.375rem)]\" aria-labelledby=\"beyond-heading\">",
+                    "target": [
+                      "#beyond"
+                    ]
+                  }
+                ],
+                "impact": "serious",
+                "message": "Element has insufficient color contrast of 1.26 (foreground color: #2c2c2e, background color: #19191a, font size: 102.1pt (136.08px), font weight: normal). Expected contrast ratio of 3:1"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<p class=\"select-none text-center text-[clamp(4rem,18vw,20.625rem)] leading-none tracking-[6px] uppercase text-[rgba(107,107,112,0.23)] blur-[10.5px]\" aria-hidden=\"true\">Beyond</p>",
+            "target": [
+              ".mb-fluid-md > .select-none.text-\\[clamp\\(4rem\\,18vw\\,20\\.625rem\\)\\].tracking-\\[6px\\]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #2c2c2e, background color: #19191a, font size: 102.1pt (136.08px), font weight: normal). Expected contrast ratio of 3:1"
+          }
+        ]
+      }
+    ]
+  }
+]

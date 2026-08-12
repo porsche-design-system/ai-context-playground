@@ -1,0 +1,893 @@
+{
+  "url": "http://localhost:3000/personalized-mailing",
+  "scannedAt": "2026-08-12T13:06:40.818Z",
+  "modes": [
+    "axe",
+    "keyboard",
+    "tree",
+    "viewport",
+    "coverage"
+  ],
+  "axeAvailable": true,
+  "scans": {
+    "axe": {
+      "status": "ok",
+      "violationCount": 1,
+      "passCount": 28,
+      "incompleteCount": 3,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT",
+            "RGAAv4",
+            "RGAA-3.2.1"
+          ],
+          "nodes": [
+            {
+              "target": [
+                ".mb-fluid-md > .select-none.text-\\[clamp\\(4rem\\,18vw\\,20\\.625rem\\)\\].tracking-\\[6px\\]"
+              ],
+              "html": "<p class=\"select-none text-center text-[clamp(4rem,18vw,20.625rem)] leading-none tracking-[6px] uppercase text-[rgba(107,107,112,0.23)] blur-[10.5px]\" aria-hidden=\"true\">Beyond</p>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #2c2c2e, background color: #19191a, font size: 172.8pt (230.4px), font weight: normal). Expected contrast ratio of 3:1"
+            }
+          ]
+        }
+      ]
+    },
+    "keyboard": {
+      "status": "ok",
+      "tabStopCount": 53,
+      "keyboardTraps": [],
+      "tabSequence": [
+        {
+          "nodeId": 1,
+          "tag": "p-wordmark",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 195,
+          "height": 13
+        },
+        {
+          "nodeId": 2,
+          "tag": "div",
+          "role": "tabpanel",
+          "name": "",
+          "id": "hero-panel",
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 1075,
+          "height": 605
+        },
+        {
+          "nodeId": 3,
+          "tag": "button",
+          "role": "tab",
+          "name": "Außenansicht",
+          "id": "hero-tab-0",
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 88,
+          "height": 64
+        },
+        {
+          "nodeId": 4,
+          "tag": "p-button-pure",
+          "role": null,
+          "name": "Vorherige Ansicht",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 5,
+          "tag": "p-button-pure",
+          "role": null,
+          "name": "Nächste Ansicht",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 6,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 7,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 8,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 9,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 10,
+          "tag": "p-button-pure",
+          "role": null,
+          "name": "Zur Konfiguration hinzufügen",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 541,
+          "height": 52
+        },
+        {
+          "nodeId": 11,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 12,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Burmester© High-End-Surround-Sound-SystemErleben Sie Klang a",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 715
+        },
+        {
+          "nodeId": 13,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 14,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 15,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 16,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 17,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 18,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 19,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 20,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 21,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "Download WallpaperDownload Wallpaper",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 664
+        },
+        {
+          "nodeId": 22,
+          "tag": "p-button",
+          "role": null,
+          "name": "Angebot anfragen",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 175,
+          "height": 56
+        },
+        {
+          "nodeId": 23,
+          "tag": "p-button",
+          "role": null,
+          "name": "Kontakt aufnehmen",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 187,
+          "height": 56
+        },
+        {
+          "nodeId": 24,
+          "tag": "p-accordion",
+          "role": null,
+          "name": "MyPorsche AppSteuern Sie Fahrzeugfunktionen remote, prüfen S",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1164,
+          "height": 100
+        },
+        {
+          "nodeId": 25,
+          "tag": "p-accordion",
+          "role": null,
+          "name": "Porsche ExperienceEntdecken Sie exklusive Fahrerlebnisse, Ev",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1164,
+          "height": 60
+        },
+        {
+          "nodeId": 26,
+          "tag": "p-accordion",
+          "role": null,
+          "name": "CommunityTauschen Sie sich mit anderen Porsche Fahrern aus u",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1164,
+          "height": 60
+        },
+        {
+          "nodeId": 27,
+          "tag": "p-accordion",
+          "role": null,
+          "name": "EventsErleben Sie spannende Veranstaltungen – von Premieren ",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1164,
+          "height": 60
+        },
+        {
+          "nodeId": 28,
+          "tag": "p-button",
+          "role": null,
+          "name": "MyPorsche App öffnen",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 56,
+          "height": 56
+        },
+        {
+          "nodeId": 29,
+          "tag": "p-select",
+          "role": null,
+          "name": "GermanyChinaJapanSouth KoreaAustriaFranceGermanyGreat Britai",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1033,
+          "height": 84
+        },
+        {
+          "nodeId": 30,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Terms and Conditions",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 144,
+          "height": 24
+        },
+        {
+          "nodeId": 31,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Privacy Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 95,
+          "height": 24
+        },
+        {
+          "nodeId": 32,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Imprint and Legal Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 163,
+          "height": 24
+        },
+        {
+          "nodeId": 33,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Accessibility Statement",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 158,
+          "height": 24
+        },
+        {
+          "nodeId": 34,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Open Source Software Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 197,
+          "height": 24
+        },
+        {
+          "nodeId": 35,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Press",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "nodeId": 36,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Jobs and Careers",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 113,
+          "height": 24
+        },
+        {
+          "nodeId": 37,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Studio F. A. Porsche",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 132,
+          "height": 24
+        },
+        {
+          "nodeId": 38,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Data Privacy",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 83,
+          "height": 24
+        },
+        {
+          "nodeId": 39,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "My Orders",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 68,
+          "height": 24
+        },
+        {
+          "nodeId": 40,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Porsche Homepage",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 129,
+          "height": 24
+        },
+        {
+          "nodeId": 41,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Porsche Car Configurator",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 167,
+          "height": 24
+        },
+        {
+          "nodeId": 42,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Find a dealer",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 84,
+          "height": 24
+        },
+        {
+          "nodeId": 43,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Instagram",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 44,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Facebook",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 45,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "X",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 46,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Pinterest",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 47,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "YouTube",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 48,
+          "tag": "a",
+          "role": null,
+          "name": "Jetzt bei Google Play",
+          "id": null,
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 120,
+          "height": 40
+        },
+        {
+          "nodeId": 49,
+          "tag": "a",
+          "role": null,
+          "name": "Im App Store laden",
+          "id": null,
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 120,
+          "height": 40
+        },
+        {
+          "nodeId": 50,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Legal notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 81,
+          "height": 24
+        },
+        {
+          "nodeId": 51,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Privacy notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 93,
+          "height": 24
+        },
+        {
+          "nodeId": 52,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Accessibility Statement",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 158,
+          "height": 24
+        },
+        {
+          "nodeId": 53,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Open Source Software Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 197,
+          "height": 24
+        }
+      ]
+    },
+    "tree": {
+      "status": "ok",
+      "title": "Personalized Mailing | Porsche",
+      "lang": "en",
+      "landmarks": [
+        {
+          "role": "banner",
+          "name": null,
+          "tag": "header"
+        },
+        {
+          "role": "main",
+          "name": null,
+          "tag": "main"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": null,
+          "tag": "section"
+        },
+        {
+          "role": "contentinfo",
+          "name": null,
+          "tag": "footer"
+        },
+        {
+          "role": "navigation",
+          "name": "Footer",
+          "tag": "nav"
+        },
+        {
+          "role": "navigation",
+          "name": "Rechtliches",
+          "tag": "nav"
+        },
+        {
+          "role": "region",
+          "name": "Beliebte Ausstattungsoptionen",
+          "tag": "div"
+        },
+        {
+          "role": "region",
+          "name": "Beauty-Aufnahmen des Fahrzeugs",
+          "tag": "div"
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        }
+      ],
+      "roleCounts": {
+        "tabpanel": 1,
+        "tab": 4,
+        "option": 12,
+        "tablist": 1,
+        "status": 10,
+        "region": 2,
+        "presentation": 5,
+        "group": 12,
+        "combobox": 1,
+        "listbox": 1,
+        "alert": 2
+      },
+      "hasSkipLink": false,
+      "h1Count": 1,
+      "skippedHeadingLevels": [],
+      "missingLandmarks": [],
+      "ariaSnapshot": "- banner:\n  - link \"Porsche Startseite\":\n    - /url: /\n    - img \"Porsche\"\n- main:\n  - region \"Lieber Herr Pillai, Ihr 911 wartet auf Sie.\":\n    - heading \"Lieber Herr Pillai, Ihr 911 wartet auf Sie.\" [level=1]\n    - tabpanel \"Außenansicht\":\n      - img \"Porsche 911 in dunkler Umgebung, Seitenansicht\"\n    - tablist \"Fahrzeugansichten\":\n      - tab \"Außenansicht\" [selected]\n      - tab \"Heckansicht\"\n      - tab \"Detail\"\n      - tab \"Interieur\"\n    - button \"Vorherige Ansicht\"\n    - status\n    - button \"Nächste Ansicht\"\n    - status\n  - region \"Persönliche Nachricht\":\n    - heading \"Persönliche Nachricht\" [level=2]\n    - paragraph: \"Es war mir eine Freude, gemeinsam mit Ihnen Ihren 911 zu konfigurieren. Mein Ziel: ein Porsche, der Ihre Leidenschaft und Persönlichkeit widerspiegelt. Denn es geht nicht um einen Porsche – es geht um Ihren Porsche.\"\n    - paragraph: Scott Lee\n    - paragraph: Verkaufsberater, Porsche Zentrum Adelaide\n  - region \"Highlights Ihrer Konfiguration\":\n    - heading \"Highlights Ihrer Konfiguration\" [level=2]\n    - article:\n      - img \"Nahaufnahme des Club-Leder-Interieurs\"\n      - text: Sehr gefragt\n      - paragraph: Interieur-Material\n      - paragraph: Club-Leder-Interieur\n    - article:\n      - img \"Nahaufnahme der Räder\"\n      - paragraph: Interieur-Material\n      - paragraph: Club-Leder-Interieur\n    - article:\n      - img \"Nahaufnahme der Lederausstattung\"\n      - text: Sehr gefragt\n      - paragraph: Interieur-Material\n      - paragraph: Club-Leder-Interieur\n  - region \"Options\":\n    - heading \"Options\" [level=2]\n    - paragraph: Viele Kunden haben mit uns ihren Traum-Porsche konfiguriert. Diese Optionen haben sie begeistert – und wir sind sicher, dass das bei Ihnen nicht anders sein wird.\n    - link \"Skip carousel entries\":\n      - /url: \"#beauty\"\n    - button \"Previous slide\"\n    - status\n    - button \"Go to first slide\" [disabled]\n    - status\n    - region \"Beliebte Ausstattungsoptionen\":\n      - group \"1 of 3\":\n        - img \"Burmester Lautsprecher im Türpanel\"\n        - paragraph: Burmester© High-End-Surround-Sound-System\n        - paragraph: Erleben Sie Klang auf höchstem Niveau.\n        - button \"Zur Konfiguration hinzufügen\"\n        - status\n      - group \"2 of 3\":\n        - img \"Porsche Interieur Ambiente\"\n        - paragraph: Interieur-Ambiente\n        - paragraph: Feinste Materialien für Ihr persönliches Fahrerlebnis.\n      - group \"3 of 3\":\n        - img \"Sport Chrono Detail\"\n        - paragraph: Sport Chrono Paket\n        - paragraph: Präzision, die Sie spüren – auf jeder Fahrt.\n  - region \"Beauty\":\n    - heading \"Beauty\" [level=2]\n    - link \"Skip carousel entries\":\n      - /url: \"#history\"\n    - button \"Previous slide\"\n    - status\n    - button \"Go to first slide\" [disabled]\n    - status\n    - region \"Beauty-Aufnahmen des Fahrzeugs\":\n      - group \"1 of 6\":\n        - img \"Porsche 911 Heckansicht von oben\"\n      - group \"2 of 6\":\n        - img \"Porsche 911 Seitenansicht bei Dämmerung\"\n      - group \"3 of 6\":\n        - img \"Porsche 911 bei Nacht\"\n        - text: Download Wallpaper\n      - group \"4 of 6\":\n        - img \"Porsche 911 Frontansicht\"\n        - text: Download Wallpaper\n      - group \"5 of 6\":\n        - img \"Porsche 911 in Bewegung\"\n      - group \"6 of 6\":\n        - img \"Porsche 911 Detailansicht\"\n  - region \"Die Geschichte, die niemals stillsteht.\":\n    - heading \"Die Geschichte, die niemals stillsteht.\" [level=2]\n    - img \"Historischer Porsche 911, silber\"\n    - img \"Historischer Porsche 911, orange\"\n    - img \"Historischer Porsche 911, rot\"\n    - img \"Historischer Porsche 911, dunkel\"\n    - img \"Historischer Porsche 911, grau\"\n    - img \"Historischer Porsche 911, blau\"\n    - img \"Historischer Porsche 911, gelb\"\n    - img \"Historischer Porsche 911, weiß\"\n    - img \"Historischer Porsche 911, hellblau\"\n    - img \"Porsche 911 Heckpartie bei Nacht mit leuchtenden Rücklichtern\"\n    - paragraph: Und jetzt liegt es an Ihnen, das Erbe des 911 weiterzutragen.\n    - button \"Angebot anfragen\"\n    - status\n    - button \"Kontakt aufnehmen\"\n    - status\n    - img \"Scott Lee\"\n    - paragraph: Scott Lee\n    - paragraph: Verkaufsberater, Porsche Zentrum Adelaide\n  - region \"Beyond\":\n    - heading \"Beyond\" [level=2]\n    - group:\n      - heading \"MyPorsche App\" [level=3]\n      - paragraph: Steuern Sie Fahrzeugfunktionen remote, prüfen Sie den Status und bleiben Sie mit Ihrem Porsche verbunden – jederzeit und überall.\n    - group:\n      - heading \"Porsche Experience\" [level=3]\n    - group:\n      - heading \"Community\" [level=3]\n    - group:\n      - heading \"Events\" [level=3]\n    - img \"MyPorsche App auf zwei Smartphones\"\n    - button \"MyPorsche App öffnen\"\n    - status\n- contentinfo:\n  - text: Lieferland ändern\n  - combobox \"Lieferland ändern\": Germany\n  - alert\n  - navigation \"Footer\":\n    - heading \"Legal Services\" [level=3]\n    - list:\n      - listitem:\n        - link \"Terms and Conditions\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Privacy Notice\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Imprint and Legal Notice\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Accessibility Statement\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Open Source Software Notice\":\n          - /url: \"#\"\n    - heading \"Porsche Design\" [level=3]\n    - list:\n      - listitem:\n        - link \"Press\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Jobs and Careers\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Studio F. A. Porsche\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Data Privacy\":\n          - /url: \"#\"\n    - heading \"Online Services\" [level=3]\n    - list:\n      - listitem:\n        - link \"My Orders\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Porsche Homepage\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Porsche Car Configurator\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Find a dealer\":\n          - /url: \"#\"\n  - link \"Instagram\":\n    - /url: \"#instagram\"\n  - link \"Facebook\":\n    - /url: \"#facebook\"\n  - link \"X\":\n    - /url: \"#x\"\n  - link \"Pinterest\":\n    - /url: \"#pinterest\"\n  - link \"YouTube\":\n    - /url: \"#youtube\"\n  - img \"Mastercard\"\n  - img \"PayPal\"\n  - img \"Visa\"\n  - link \"Jetzt bei Google Play\":\n    - /url: https://play.google.com/store\n    - text: Get it on\n    - img \"Google Play\"\n  - link \"Im App Store laden\":\n    - /url: https://www.apple.com/app-store/\n    - text: Download on the App Store\n  - paragraph: The consumption and emission values stated were determined in accordance with the legally prescribed measurement procedures. Since September 1, 2017, certain new vehicles have been type-approved in accordance with the Worldwide Harmonized Vehicles Test Procedure (WLTP), a more realistic test procedure for measuring fuel/electricity consumption and CO₂ emissions. Since September 1, 2018, the WLTP has replaced the New European Driving Cycle (NEDC). Due to the more realistic testing conditions, the fuel/electricity consumption and CO₂ emission values measured according to the WLTP are, in many cases, higher than those measured according to the NEDC. As a result, vehicle taxation may change accordingly starting September 1, 2018. Further information on the differences between WLTP and NEDC can be found at www.porsche.com/wltp. Currently, regardless of the applied type-approval procedure, it remains mandatory to communicate NEDC values. The additional disclosure of WLTP values may be done on a voluntary basis until their mandatory use. In the case of new vehicles type-approved according to WLTP, NEDC values are derived from WLTP values and stated during the transitional period. Where NEDC values are stated as ranges, they do not refer to a specific individual vehicle and are not part of the offer. They serve solely for comparison purposes between different vehicle types. Optional equipment and accessories (attachments, tire formats, etc.) can alter relevant vehicle parameters such as weight, rolling resistance, and aerodynamics, and can influence fuel/electricity consumption, CO₂ emissions, and performance values of a vehicle in addition to weather and traffic conditions and individual driving behavior. Further information on the official fuel/electricity consumption and official specific CO₂ emissions of new passenger cars can be found in the \"Guide on fuel consumption, CO₂ emissions and electricity consumption of new passenger cars,\" available free of charge at all sales outlets and from DAT. Neither the number of active users of this Porsche Connect Store nor the number of active users of the App Center available in the connected vehicle (Macan electric) upon activation of the Connect services exceeds the threshold of 45 million active users in the European Union as defined by the Digital Services Act (DSA). Important information regarding fully electric Porsche models can be found here.\n  - img \"Porsche\"\n  - paragraph: © 2026 Porsche Sales and Marketplace, Inc.\n  - navigation \"Rechtliches\":\n    - link \"Legal notice\":\n      - /url: \"#\"\n    - link \"Privacy notice\":\n      - /url: \"#\"\n    - link \"Accessibility Statement\":\n      - /url: \"#\"\n    - link \"Open Source Software Notice\":\n      - /url: \"#\""
+    },
+    "viewport": {
+      "status": "ok",
+      "reflowFailures": [
+        320,
+        1024
+      ],
+      "viewports": [
+        {
+          "width": 320,
+          "horizontalOverflow": true,
+          "scrollWidth": 452,
+          "clientWidth": 320,
+          "undersizedTargets": [],
+          "axeViolationCount": 1,
+          "axeViolationIds": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 768,
+          "horizontalOverflow": false,
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "undersizedTargets": [],
+          "axeViolationCount": 1,
+          "axeViolationIds": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1024,
+          "horizontalOverflow": true,
+          "scrollWidth": 1102,
+          "clientWidth": 1024,
+          "undersizedTargets": [],
+          "axeViolationCount": 1,
+          "axeViolationIds": [
+            "color-contrast"
+          ]
+        },
+        {
+          "width": 1440,
+          "horizontalOverflow": false,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "undersizedTargets": [],
+          "axeViolationCount": 1,
+          "axeViolationIds": [
+            "color-contrast"
+          ]
+        }
+      ]
+    },
+    "coverage": {
+      "status": "ok",
+      "notChecked": [
+        {
+          "criterion": "2.4.7 Focus Visible",
+          "reason": "Focus indicators are commonly painted with ::before/::after or ::part(), which computed styles do not expose. Any automated verdict would be a guess.",
+          "verifyBy": "Tab through the page and confirm every stop shows a visible indicator."
+        },
+        {
+          "criterion": "2.1.1 Keyboard (operability)",
+          "reason": "tabindex=\"-1\" is a legitimate pattern (roving tabindex, redundant links, programmatic focus targets), so it cannot be treated as a defect.",
+          "verifyBy": "Operate each control with Enter, Space and arrow keys."
+        },
+        {
+          "criterion": "1.4.3 Contrast (Minimum)",
+          "reason": "3 component(s) colour slotted text through the <slot> element (p-text, p-button-pure, p-button). Computed style on the host reports a different colour, so contrast results for this text — including axe-core's — may be wrong in either direction.",
+          "verifyBy": "Sample this text with a colour picker or the browser contrast inspector."
+        }
+      ]
+    }
+  },
+  "behavioralConfidence": "High",
+  "coverage": {
+    "notChecked": [
+      {
+        "criterion": "2.4.7 Focus Visible",
+        "reason": "Focus indicators are commonly painted with ::before/::after or ::part(), which computed styles do not expose. Any automated verdict would be a guess.",
+        "verifyBy": "Tab through the page and confirm every stop shows a visible indicator."
+      },
+      {
+        "criterion": "2.1.1 Keyboard (operability)",
+        "reason": "tabindex=\"-1\" is a legitimate pattern (roving tabindex, redundant links, programmatic focus targets), so it cannot be treated as a defect.",
+        "verifyBy": "Operate each control with Enter, Space and arrow keys."
+      },
+      {
+        "criterion": "1.4.3 Contrast (Minimum)",
+        "reason": "3 component(s) colour slotted text through the <slot> element (p-text, p-button-pure, p-button). Computed style on the host reports a different colour, so contrast results for this text — including axe-core's — may be wrong in either direction.",
+        "verifyBy": "Sample this text with a colour picker or the browser contrast inspector."
+      }
+    ]
+  },
+  "summary": {
+    "axeViolations": 1,
+    "keyboardTraps": 0,
+    "tabStops": 53,
+    "reflowFailures": 2,
+    "h1Count": 1,
+    "scansCompleted": "5/5"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "rule_id": "color-contrast",
+    "selector": ".select-none",
+    "reason": "Purely decorative watermark text with aria-hidden=true, opacity 0.23, 10.5px blur filter, and user-select:none. Conveys no information and cannot be selected or read by AT. WCAG 1.4.3 exception for pure decoration applies. The same words (Beauty, Beyond) are available to screen readers via sr-only PHeading elements with IDs beauty-heading and beyond-heading."
+  }
+]

@@ -1,0 +1,380 @@
+{
+  "scoring": {
+    "model": "a11y-severity-scoring-v2",
+    "profile": "balanced",
+    "sources": [
+      "agent-review",
+      "playwright"
+    ]
+  },
+  "coverage": {
+    "not_checked": [
+      {
+        "criterion": "2.4.7 Focus Visible",
+        "reason": "Focus indicators are commonly painted with ::before/::after or ::part(), which computed styles do not expose. Any automated verdict would be a guess.",
+        "verifyBy": "Tab through the page and confirm every stop shows a visible indicator."
+      },
+      {
+        "criterion": "2.1.1 Keyboard (operability)",
+        "reason": "tabindex=\"-1\" is a legitimate pattern (roving tabindex, redundant links, programmatic focus targets), so it cannot be treated as a defect.",
+        "verifyBy": "Operate each control with Enter, Space and arrow keys."
+      },
+      {
+        "criterion": "1.4.3 Contrast (Minimum)",
+        "reason": "3 component(s) colour slotted text through the <slot> element (p-text, p-button-pure, p-button). Computed style on the host reports a different colour, so contrast results for this text \u2014 including axe-core's \u2014 may be wrong in either direction.",
+        "verifyBy": "Sample this text with a colour picker or the browser contrast inspector."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "http://localhost:3000/personalized-mailing",
+      "score": 40,
+      "grade": "D",
+      "counts": {
+        "critical": 0,
+        "serious": 7,
+        "moderate": 4,
+        "minor": 1
+      },
+      "finding_count": 12,
+      "dismissed_count": 1
+    }
+  ],
+  "overall": {
+    "score": 40,
+    "grade": "D",
+    "counts": {
+      "critical": 0,
+      "serious": 7,
+      "moderate": 4,
+      "minor": 1
+    },
+    "finding_count": 12,
+    "dismissed_count": 1
+  },
+  "findings": [
+    {
+      "rule_id": "reflow",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "url": "http://localhost:3000/personalized-mailing",
+        "selector": "document"
+      },
+      "description": "Horizontal scrolling required at 320px, 1024px.",
+      "impact": "Users who zoom or use small screens must scroll in two dimensions.",
+      "remediation": "Use responsive layout so content reflows to a single column.",
+      "wcag": "1.4.10",
+      "wcag_level": "AA",
+      "sources": [
+        "playwright"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "phase": "10",
+      "source_count": 2,
+      "corroborated_by": [
+        "agent-review",
+        "playwright"
+      ]
+    },
+    {
+      "rule_id": "html-lang-valid",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "html",
+        "file": "src/app/layout.tsx",
+        "line": 23,
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "html element has lang=\"en\" but page content is primarily German.",
+      "impact": "Screen readers and translation tools pronounce German text with English phonetics, making content unintelligible for German-speaking users relying on text-to-speech.",
+      "remediation": "Set lang=\"de\" on the html element in layout.tsx, or use a per-route layout for the German personalized-mailing page.",
+      "wcag": "3.1.1 Language of Page",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/html-lang-valid/",
+      "phase": "2",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "bypass",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "body",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "No skip navigation link exists on the page.",
+      "impact": "Keyboard-only and screen reader users must Tab through the header and all preceding content on every page load before reaching main content.",
+      "remediation": "Add a visually hidden skip link as the first focusable element: <a href=\"#main-content\" className=\"sr-only focus:not-sr-only\">Skip to main content</a>. Add id=\"main-content\" to the <main> element.",
+      "wcag": "2.4.1 Bypass Blocks",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/bypass/",
+      "phase": "2",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "aria-prohibited-attr",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "div[aria-label='Collage historischer 911 Modelle']",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "line": 614,
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "aria-label on a plain <div> (role=\"generic\") is prohibited by ARIA 1.2.",
+      "impact": "Screen readers may ignore the aria-label entirely, giving no context for the image collage to non-sighted users.",
+      "remediation": "Add role=\"img\" to the div: <div role=\"img\" aria-label=\"Collage historischer 911 Modelle\" ...>",
+      "wcag": "4.1.2 Name, Role, Value",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/aria-prohibited-attr/",
+      "phase": "7",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "aria-prohibited-attr",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "div[aria-label='Historische 911 Modelle']",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "line": 628,
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "aria-label on a plain <div> (role=\"generic\") is prohibited by ARIA 1.2 \u2014 history mobile grid.",
+      "impact": "Screen readers may ignore the aria-label, giving no context for the grid of historical car images on mobile viewports.",
+      "remediation": "Add role=\"img\" to the div: <div role=\"img\" aria-label=\"Historische 911 Modelle\" ...>",
+      "wcag": "4.1.2 Name, Role, Value",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/aria-prohibited-attr/",
+      "phase": "7",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "aria-prohibited-attr",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "div[aria-label='Zahlungsmethoden']",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "line": 825,
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "aria-label on a plain <div> (role=\"generic\") is prohibited by ARIA 1.2 \u2014 payment methods group.",
+      "impact": "Screen readers may not announce the group label \"Zahlungsmethoden\", leaving payment method logos unlabelled as a group.",
+      "remediation": "Add role=\"group\" to the div: <div role=\"group\" aria-label=\"Zahlungsmethoden\" ...>",
+      "wcag": "4.1.2 Name, Role, Value",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/aria-prohibited-attr/",
+      "phase": "7",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "reflow",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "selector": "body",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "Page overflows horizontally at 320px viewport width (scrollWidth 452px vs clientWidth 320px, 132px overflow). WCAG 1.4.10 requires content to reflow without horizontal scrolling at 320 CSS pixels.",
+      "impact": "Users who zoom to 400% on a 1280px display, or users on small devices, must scroll horizontally to access content \u2014 blocking effective use of the page.",
+      "remediation": "Investigate and remove the source of overflow. Likely candidates: PCarousel with width=\"extended\" applying negative margins, or the PTabsBar + navigation button flex container in the hero section. Verify each section at 320px in DevTools responsive mode.",
+      "wcag": "1.4.10 Reflow",
+      "wcag_level": "AA",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "phase": "10",
+      "source_count": 2,
+      "corroborated_by": [
+        "agent-review",
+        "playwright"
+      ]
+    },
+    {
+      "rule_id": "html-lang-parts",
+      "severity": "moderate",
+      "confidence": "medium",
+      "location": {
+        "selector": "html",
+        "file": "src/app/layout.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "English text content throughout the page (footer headings, legal links, app store labels) lacks lang=\"en\" attribute overrides within a German page context.",
+      "impact": "Once html lang is corrected to \"de\", screen readers will mispronounce English strings such as \"Legal Services\", \"Privacy Notice\", and \"Download on the App Store\".",
+      "remediation": "After fixing html lang to \"de\", add lang=\"en\" to elements containing English text: footer column headings, English link labels, and app store badge text.",
+      "wcag": "3.1.2 Language of Parts",
+      "wcag_level": "AA",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html",
+      "phase": "2",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "live-region-missing",
+      "severity": "moderate",
+      "confidence": "medium",
+      "location": {
+        "selector": "#hero-panel",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "line": 301,
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "Activating the hero prev/next navigation buttons changes the displayed vehicle image without any live region announcement.",
+      "impact": "Screen reader users who activate the prev/next buttons receive no feedback about which vehicle view is now displayed; they must manually navigate to the image to discover the change.",
+      "remediation": "Add a polite live region: <div aria-live=\"polite\" aria-atomic=\"true\" className=\"sr-only\">{activeHero.label}</div> and update it when heroIndex changes.",
+      "wcag": "4.1.3 Status Messages",
+      "wcag_level": "AA",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "phase": "6",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "reflow-1024",
+      "severity": "moderate",
+      "confidence": "high",
+      "location": {
+        "selector": "body",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "Page overflows horizontally at 1024px viewport (scrollWidth 1102px, 78px overflow).",
+      "impact": "Users on tablet-sized screens or narrow browser windows experience unwanted horizontal scroll.",
+      "remediation": "Same investigation as the 320px reflow issue; the overflow element likely affects both breakpoints. Check PCarousel extended width calculations at md breakpoint.",
+      "wcag": "1.4.10 Reflow",
+      "wcag_level": "AA",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "phase": "10",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "carousel-keyboard-offscreen",
+      "severity": "moderate",
+      "confidence": "medium",
+      "location": {
+        "selector": "p-carousel",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "All carousel slides (options and beauty carousels) are keyboard-accessible including off-screen slides, as observed in the 53-stop tab sequence. PDS PCarousel may not apply aria-hidden to non-visible slides.",
+      "impact": "Keyboard users must Tab through multiple off-screen, invisible carousel items before reaching subsequent page sections, increasing cognitive load and navigation time.",
+      "remediation": "Verify whether PDS PCarousel applies aria-hidden to off-screen slides. If not, report to PDS as a component issue. As a workaround, the carousel skip link (skipLinkTarget) is already present and should be announced to users as an escape route.",
+      "wcag": "2.1.1 Keyboard",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+      "phase": "10",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    },
+    {
+      "rule_id": "accessible-name-duplicate",
+      "severity": "minor",
+      "confidence": "medium",
+      "location": {
+        "selector": "p-carousel p-tag",
+        "file": "src/app/components/PersonalizedMailing.tsx",
+        "url": "http://localhost:3000/personalized-mailing"
+      },
+      "description": "Carousel slide accessible names include \"Download WallpaperDownload Wallpaper\" with the PTag text duplicated \u2014 likely PDS renders slot text in both light and shadow DOM contributing to name computation.",
+      "impact": "Screen readers announce redundant text for wallpaper download slides, creating minor confusion.",
+      "remediation": "Investigate PDS PTag accessible name computation. If the outer slide div is named from its text content, add aria-label to the slide div with a descriptive name for each slide.",
+      "wcag": "4.1.2 Name, Role, Value",
+      "wcag_level": "A",
+      "sources": [
+        "agent-review"
+      ],
+      "help_url": "https://accessibilityinsights.io/info-examples/web/aria-label/",
+      "phase": "10",
+      "source_count": 1,
+      "corroborated_by": [
+        "agent-review"
+      ]
+    }
+  ],
+  "dismissed": [
+    {
+      "rule_id": "color-contrast",
+      "severity": "serious",
+      "confidence": "high",
+      "location": {
+        "url": "http://localhost:3000/personalized-mailing",
+        "selector": ".mb-fluid-md > .select-none.text-\\[clamp\\(4rem\\,18vw\\,20\\.625rem\\)\\].tracking-\\[6px\\]",
+        "html": "<p class=\"select-none text-center text-[clamp(4rem,18vw,20.625rem)] leading-none tracking-[6px] uppercase text-[rgba(107,107,112,0.23)] blur-[10.5px]\" aria-hidden=\"true\">Beyond</p>"
+      },
+      "description": "Elements must meet minimum color contrast ratio thresholds",
+      "impact": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "remediation": "Fix any of the following:   Element has insufficient color contrast of 1.26 (foreground color: #2c2c2e, background color: #19191a, font size: 102.1pt (136.08px), font weight: normal). Expected contrast ratio of 3:1",
+      "wcag": "1.4.3",
+      "wcag_level": "AA",
+      "sources": [
+        "axe"
+      ],
+      "help_url": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=webdriverjs",
+      "phase": "1",
+      "source_count": 1,
+      "corroborated_by": [
+        "axe"
+      ],
+      "dismissed": true,
+      "dismissal_reason": "Purely decorative watermark text with aria-hidden=true, opacity 0.23, 10.5px blur filter, and user-select:none. Conveys no information and cannot be selected or read by AT. WCAG 1.4.3 exception for pure decoration applies. The same words (Beauty, Beyond) are available to screen readers via sr-only PHeading elements with IDs beauty-heading and beyond-heading."
+    }
+  ]
+}

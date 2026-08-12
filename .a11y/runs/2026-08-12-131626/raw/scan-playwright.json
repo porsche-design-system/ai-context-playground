@@ -1,0 +1,729 @@
+{
+  "url": "http://localhost:3000/landing-page",
+  "scannedAt": "2026-08-12T11:23:57.881Z",
+  "modes": [
+    "axe",
+    "keyboard",
+    "tree",
+    "viewport",
+    "coverage"
+  ],
+  "axeAvailable": true,
+  "scans": {
+    "axe": {
+      "status": "ok",
+      "violationCount": 0,
+      "passCount": 25,
+      "incompleteCount": 3,
+      "violations": []
+    },
+    "keyboard": {
+      "status": "ok",
+      "tabStopCount": 46,
+      "keyboardTraps": [],
+      "tabSequence": [
+        {
+          "nodeId": 1,
+          "tag": "p-button-pure",
+          "role": null,
+          "name": "Menu",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 66,
+          "height": 24
+        },
+        {
+          "nodeId": 2,
+          "tag": "p-wordmark",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 195,
+          "height": 13
+        },
+        {
+          "nodeId": 3,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Wishlist",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 4,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Shopping bag",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 5,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Account",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 6,
+          "tag": "p-button",
+          "role": null,
+          "name": "Pause background media",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 36,
+          "height": 36
+        },
+        {
+          "nodeId": 7,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 427,
+          "height": 427
+        },
+        {
+          "nodeId": 8,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 427,
+          "height": 427
+        },
+        {
+          "nodeId": 9,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 10,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 11,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 12,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 13,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1033,
+          "height": 581
+        },
+        {
+          "nodeId": 14,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 15,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1033,
+          "height": 581
+        },
+        {
+          "nodeId": 16,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 17,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1033,
+          "height": 581
+        },
+        {
+          "nodeId": 18,
+          "tag": "p-carousel",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1280,
+          "height": 754
+        },
+        {
+          "nodeId": 19,
+          "tag": "p-link-tile",
+          "role": null,
+          "name": "",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 1033,
+          "height": 581
+        },
+        {
+          "nodeId": 20,
+          "tag": "p-link",
+          "role": null,
+          "name": "Some Label",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 134,
+          "height": 56
+        },
+        {
+          "nodeId": 21,
+          "tag": "p-link",
+          "role": null,
+          "name": "Some label",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 130,
+          "height": 56
+        },
+        {
+          "nodeId": 22,
+          "tag": "p-select",
+          "role": null,
+          "name": "GermanyChinaJapanSouth KoreaAustriaFranceGermanyGreat Britai",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 326,
+          "height": 84
+        },
+        {
+          "nodeId": 23,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Terms and Conditions",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 144,
+          "height": 24
+        },
+        {
+          "nodeId": 24,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Privacy Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 95,
+          "height": 24
+        },
+        {
+          "nodeId": 25,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Imprint and Legal Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 163,
+          "height": 24
+        },
+        {
+          "nodeId": 26,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Accessibility Statement",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 158,
+          "height": 24
+        },
+        {
+          "nodeId": 27,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Open Source Software Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 197,
+          "height": 24
+        },
+        {
+          "nodeId": 28,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Press",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "nodeId": 29,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Jobs and Careers",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 113,
+          "height": 24
+        },
+        {
+          "nodeId": 30,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Studio F. A. Porsche",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 132,
+          "height": 24
+        },
+        {
+          "nodeId": 31,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Data Privacy",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 83,
+          "height": 24
+        },
+        {
+          "nodeId": 32,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "My Orders",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 68,
+          "height": 24
+        },
+        {
+          "nodeId": 33,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Porsche Homepage",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 129,
+          "height": 24
+        },
+        {
+          "nodeId": 34,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Porsche Car Configurator",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 167,
+          "height": 24
+        },
+        {
+          "nodeId": 35,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Find a dealer",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 84,
+          "height": 24
+        },
+        {
+          "nodeId": 36,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Instagram",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 37,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Facebook",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 38,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "X",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 39,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Pinterest",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 40,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "YouTube",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 24,
+          "height": 24
+        },
+        {
+          "nodeId": 41,
+          "tag": "a",
+          "role": null,
+          "name": "Get it on Google Play",
+          "id": null,
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 120,
+          "height": 40
+        },
+        {
+          "nodeId": 42,
+          "tag": "a",
+          "role": null,
+          "name": "Download on the App Store",
+          "id": null,
+          "tabIndex": 0,
+          "inShadowDom": false,
+          "width": 120,
+          "height": 40
+        },
+        {
+          "nodeId": 43,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Legal notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 81,
+          "height": 24
+        },
+        {
+          "nodeId": 44,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Privacy notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 93,
+          "height": 24
+        },
+        {
+          "nodeId": 45,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Accessibility Statement",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 158,
+          "height": 24
+        },
+        {
+          "nodeId": 46,
+          "tag": "p-link-pure",
+          "role": null,
+          "name": "Open Source Software Notice",
+          "id": null,
+          "tabIndex": -1,
+          "inShadowDom": true,
+          "width": 197,
+          "height": 24
+        }
+      ]
+    },
+    "tree": {
+      "status": "ok",
+      "title": "Landing Page | Porsche",
+      "lang": "en",
+      "landmarks": [
+        {
+          "role": "banner",
+          "name": null,
+          "tag": "header"
+        },
+        {
+          "role": "main",
+          "name": null,
+          "tag": "main"
+        },
+        {
+          "role": "region",
+          "name": "Teasers",
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": "Carousel",
+          "tag": "section"
+        },
+        {
+          "role": "region",
+          "name": "Content",
+          "tag": "section"
+        },
+        {
+          "role": "contentinfo",
+          "name": null,
+          "tag": "footer"
+        },
+        {
+          "role": "navigation",
+          "name": "Footer",
+          "tag": "nav"
+        },
+        {
+          "role": "navigation",
+          "name": "Legal",
+          "tag": "nav"
+        },
+        {
+          "role": "region",
+          "name": "Featured content carousel",
+          "tag": "div"
+        }
+      ],
+      "headings": [
+        {
+          "level": 1,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": "Models"
+        },
+        {
+          "level": 2,
+          "name": "Services"
+        },
+        {
+          "level": 2,
+          "name": "Carousel"
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 2,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        },
+        {
+          "level": 3,
+          "name": ""
+        }
+      ],
+      "roleCounts": {
+        "option": 12,
+        "status": 11,
+        "region": 1,
+        "presentation": 4,
+        "group": 7,
+        "combobox": 1,
+        "listbox": 1,
+        "alert": 2
+      },
+      "hasSkipLink": false,
+      "h1Count": 1,
+      "skippedHeadingLevels": [],
+      "missingLandmarks": [],
+      "ariaSnapshot": "- banner:\n  - button \"Menu\"\n  - status\n  - link \"Porsche home\":\n    - /url: /\n    - img \"Porsche\"\n  - link \"Wishlist\":\n    - /url: \"#wishlist\"\n  - link \"Shopping bag\":\n    - /url: \"#bag\"\n  - link \"Account\":\n    - /url: \"#account\"\n  - paragraph: Pattern\n  - heading \"Landing Page\" [level=1]\n  - button \"Pause background media\"\n  - status\n- main:\n  - region \"Teasers\":\n    - paragraph: Teaser Headline\n    - link \"Tickets 2026\":\n      - /url: \"#tickets\"\n    - paragraph: Teaser Headline\n    - link \"Results\":\n      - /url: \"#results\"\n  - region \"Carousel\":\n    - heading \"Carousel\" [level=2]\n    - link \"Skip carousel entries\":\n      - /url: \"#content-blocks\"\n    - button \"Previous slide\"\n    - status\n    - button \"Go to first slide\" [disabled]\n    - status\n    - region \"Featured content carousel\":\n      - group \"1 of 4\":\n        - paragraph: Some description\n        - link \"Some label\":\n          - /url: \"#slide-1\"\n      - group \"2 of 4\":\n        - paragraph: Some description\n        - link \"Some label\":\n          - /url: \"#slide-2\"\n      - group \"3 of 4\":\n        - paragraph: Some description\n        - link \"Some label\":\n          - /url: \"#slide-3\"\n      - group \"4 of 4\":\n        - paragraph: Some description\n        - link \"Some label\":\n          - /url: \"#slide-4\"\n  - region \"Content\":\n    - img \"Driver view of a Porsche steering wheel and dashboard\"\n    - heading \"Some Title\" [level=2]\n    - paragraph: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum\n    - paragraph: Lorem ipsum dolor sit amet, consetetur sadipscing elitr\n    - link \"Some Label\":\n      - /url: \"#\"\n    - heading \"Some Title\" [level=2]\n    - paragraph: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum\n    - paragraph: Lorem ipsum dolor sit amet, consetetur sadipscing elitr\n    - link \"Some label\":\n      - /url: \"#\"\n    - img \"Porsche chronograph watch on a wrist\"\n- contentinfo:\n  - text: Change your delivery country\n  - combobox \"Change your delivery country\":\n    - paragraph: Germany\n  - alert\n  - navigation \"Footer\":\n    - heading \"Legal Services\" [level=3]\n    - list:\n      - listitem:\n        - link \"Terms and Conditions\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Privacy Notice\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Imprint and Legal Notice\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Accessibility Statement\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Open Source Software Notice\":\n          - /url: \"#\"\n    - heading \"Porsche Design\" [level=3]\n    - list:\n      - listitem:\n        - link \"Press\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Jobs and Careers\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Studio F. A. Porsche\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Data Privacy\":\n          - /url: \"#\"\n    - heading \"Online Services\" [level=3]\n    - list:\n      - listitem:\n        - link \"My Orders\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Porsche Homepage\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Porsche Car Configurator\":\n          - /url: \"#\"\n      - listitem:\n        - link \"Find a dealer\":\n          - /url: \"#\"\n  - link \"Instagram\":\n    - /url: \"#instagram\"\n  - link \"Facebook\":\n    - /url: \"#facebook\"\n  - link \"X\":\n    - /url: \"#x\"\n  - link \"Pinterest\":\n    - /url: \"#pinterest\"\n  - link \"YouTube\":\n    - /url: \"#youtube\"\n  - img \"Mastercard\"\n  - img \"PayPal\"\n  - img \"Visa\"\n  - link \"Get it on Google Play\":\n    - /url: https://play.google.com/store\n    - text: Get it on\n    - img \"Google Play\"\n  - link \"Download on the App Store\":\n    - /url: https://www.apple.com/app-store/\n  - paragraph: The consumption and emission values stated were determined in accordance with the legally prescribed measurement procedures. Since September 1, 2017, certain new vehicles have been type-approved in accordance with the Worldwide Harmonized Vehicles Test Procedure (WLTP), a more realistic test procedure for measuring fuel/electricity consumption and CO₂ emissions. Since September 1, 2018, the WLTP has replaced the New European Driving Cycle (NEDC). Due to the more realistic testing conditions, the fuel/electricity consumption and CO₂ emission values measured according to the WLTP are, in many cases, higher than those measured according to the NEDC. As a result, vehicle taxation may change accordingly starting September 1, 2018. Further information on the differences between WLTP and NEDC can be found at www.porsche.com/wltp. Currently, regardless of the applied type-approval procedure, it remains mandatory to communicate NEDC values. The additional disclosure of WLTP values may be done on a voluntary basis until their mandatory use. In the case of new vehicles type-approved according to WLTP, NEDC values are derived from WLTP values and stated during the transitional period. Where NEDC values are stated as ranges, they do not refer to a specific individual vehicle and are not part of the offer. They serve solely for comparison purposes between different vehicle types. Optional equipment and accessories (attachments, tire formats, etc.) can alter relevant vehicle parameters such as weight, rolling resistance, and aerodynamics, and can influence fuel/electricity consumption, CO₂ emissions, and performance values of a vehicle in addition to weather and traffic conditions and individual driving behavior. Further information on the official fuel/electricity consumption and official specific CO₂ emissions of new passenger cars can be found in the \"Guide on fuel consumption, CO₂ emissions and electricity consumption of new passenger cars,\" available free of charge at all sales outlets and from DAT. Neither the number of active users of this Porsche Connect Store nor the number of active users of the App Center available in the connected vehicle (Macan electric) upon activation of the Connect services exceeds the threshold of 45 million active users in the European Union as defined by the Digital Services Act (DSA). Important information regarding fully electric Porsche models can be found here.\n  - img \"Porsche\"\n  - paragraph: © 2026 Porsche Sales and Marketplace, Inc.\n  - navigation \"Legal\":\n    - link \"Legal notice\":\n      - /url: \"#\"\n    - link \"Privacy notice\":\n      - /url: \"#\"\n    - link \"Accessibility Statement\":\n      - /url: \"#\"\n    - link \"Open Source Software Notice\":\n      - /url: \"#\""
+    },
+    "viewport": {
+      "status": "ok",
+      "reflowFailures": [],
+      "viewports": [
+        {
+          "width": 320,
+          "horizontalOverflow": false,
+          "scrollWidth": 320,
+          "clientWidth": 320,
+          "undersizedTargets": [],
+          "axeViolationCount": 0,
+          "axeViolationIds": []
+        },
+        {
+          "width": 768,
+          "horizontalOverflow": false,
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "undersizedTargets": [],
+          "axeViolationCount": 0,
+          "axeViolationIds": []
+        },
+        {
+          "width": 1024,
+          "horizontalOverflow": false,
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "undersizedTargets": [],
+          "axeViolationCount": 0,
+          "axeViolationIds": []
+        },
+        {
+          "width": 1440,
+          "horizontalOverflow": false,
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "undersizedTargets": [],
+          "axeViolationCount": 0,
+          "axeViolationIds": []
+        }
+      ]
+    },
+    "coverage": {
+      "status": "ok",
+      "notChecked": [
+        {
+          "criterion": "2.4.7 Focus Visible",
+          "reason": "Focus indicators are commonly painted with ::before/::after or ::part(), which computed styles do not expose. Any automated verdict would be a guess.",
+          "verifyBy": "Tab through the page and confirm every stop shows a visible indicator."
+        },
+        {
+          "criterion": "2.1.1 Keyboard (operability)",
+          "reason": "tabindex=\"-1\" is a legitimate pattern (roving tabindex, redundant links, programmatic focus targets), so it cannot be treated as a defect.",
+          "verifyBy": "Operate each control with Enter, Space and arrow keys."
+        },
+        {
+          "criterion": "1.4.3 Contrast (Minimum)",
+          "reason": "7 component(s) colour slotted text through the <slot> element (p-drilldown-link, p-heading, p-text, p-link, p-link-pure). Computed style on the host reports a different colour, so contrast results for this text — including axe-core's — may be wrong in either direction.",
+          "verifyBy": "Sample this text with a colour picker or the browser contrast inspector."
+        }
+      ]
+    }
+  },
+  "behavioralConfidence": "High",
+  "coverage": {
+    "notChecked": [
+      {
+        "criterion": "2.4.7 Focus Visible",
+        "reason": "Focus indicators are commonly painted with ::before/::after or ::part(), which computed styles do not expose. Any automated verdict would be a guess.",
+        "verifyBy": "Tab through the page and confirm every stop shows a visible indicator."
+      },
+      {
+        "criterion": "2.1.1 Keyboard (operability)",
+        "reason": "tabindex=\"-1\" is a legitimate pattern (roving tabindex, redundant links, programmatic focus targets), so it cannot be treated as a defect.",
+        "verifyBy": "Operate each control with Enter, Space and arrow keys."
+      },
+      {
+        "criterion": "1.4.3 Contrast (Minimum)",
+        "reason": "7 component(s) colour slotted text through the <slot> element (p-drilldown-link, p-heading, p-text, p-link, p-link-pure). Computed style on the host reports a different colour, so contrast results for this text — including axe-core's — may be wrong in either direction.",
+        "verifyBy": "Sample this text with a colour picker or the browser contrast inspector."
+      }
+    ]
+  },
+  "summary": {
+    "axeViolations": 0,
+    "keyboardTraps": 0,
+    "tabStops": 46,
+    "reflowFailures": 0,
+    "h1Count": 1,
+    "scansCompleted": "5/5"
+  }
+}
